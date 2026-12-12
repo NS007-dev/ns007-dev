@@ -56,7 +56,7 @@ An HTML/CSS clone of Instagram's front end - an early project, kept up because i
 
 - 📧 **Email:** noorscoder@gmail.com
 - 💼 **LinkedIn:** [in/noorin-sakhi](https://www.linkedin.com/in/noorin-sakhi/)
-- 🌐 **Portfolio:** [https://noorinsakhi.vercel.app/](https://noorinsakhi.vercel.app/)
+- 🌐 **Portfolio:** [https://noorinsakhi.vercel.app/](https://noorinsakhi.pages.dev/)
 
 If you're a recruiter or hiring manager and something above looks like a fit - reach out, I'd genuinely love to talk.
 
